@@ -74,11 +74,13 @@ noBtn.addEventListener("mouseenter", () => {
 
 
 // CHUVA DE CORAÇÕES 💖
+
 function chuvaDeCoracoes() {
 
     const emojis = ["💗", "💖", "💕", "💘", "❤️", "💝"];
 
-    for (let i = 0; i < 100; i++) {
+    // Cria corações continuamente durante 30 segundos
+    const intervalo = setInterval(() => {
 
         const coracao = document.createElement("div");
 
@@ -87,14 +89,10 @@ function chuvaDeCoracoes() {
 
         coracao.classList.add("coracao");
 
-        coracao.style.left =
-            Math.random() * 100 + "vw";
+        coracao.style.left = Math.random() * 100 + "vw";
 
         coracao.style.animationDuration =
-            (Math.random() * 3 + 2) + "s";
-
-        coracao.style.animationDelay =
-            Math.random() * 2 + "s";
+            (Math.random() * 3 + 3) + "s";
 
         coracao.style.fontSize =
             (Math.random() * 20 + 15) + "px";
@@ -103,8 +101,12 @@ function chuvaDeCoracoes() {
 
         setTimeout(() => {
             coracao.remove();
-        }, 7000);
+        }, 6500);
 
-    }
+    }, 100);
 
+    // Para de criar novos corações após 30 segundos
+    setTimeout(() => {
+        clearInterval(intervalo);
+    }, 30000);
 }
