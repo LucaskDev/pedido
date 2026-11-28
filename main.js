@@ -77,7 +77,7 @@ noBtn.addEventListener("mouseenter", () => {
 
 function chuvaDeCoracoes() {
 
-   const emojis = ["💗", "💖", "💕", "💘", "❤️", "😍", "🥰", "❤️‍🔥", "💝"];
+    const emojis = ["💗", "💖", "💕", "💘", "❤️", "😍", "🥰", "❤️‍🔥", "💝"];
 
     // Cria corações continuamente durante 30 segundos
     const intervalo = setInterval(() => {
